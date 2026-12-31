@@ -2,7 +2,7 @@
 
 $local = "localhost";
 $usuario = "henry";
-$senha = "Hfra2006";
+$senha = "sua_senha";
 $bd = "aplication";
 
 $mysqli = new mysqli($local, $usuario, $senha, $bd);
