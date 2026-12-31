@@ -23,7 +23,7 @@ $create_table_students = "CREATE TABLE IF NOT EXISTS tbAlunos(
 );
 describe tbAlunos;
  
-INSERT INTO tbalunos (nome, idade, matricula, curso, senha, foto, serie, nacess, email) VALUES ('henry', '17','12648','desenvolvimento sistemas', 'e10adc3949ba59abbe56e057f20f883e','ad306330522346d5561a52bf40863be6', '1','3', 'franzhenry@gmail.com');
+INSERT INTO tbalunos (nome, idade, matricula, curso, senha, foto, serie, nacess, email) VALUES ('henry', '17','12648','desenvolvimento sistemas', 'senha_exemplo','ad306330522346d5561a52bf40863be6', '1','3', 'aluno@example.com');
  
  
 SELECT * FROM tbAlunos;";
