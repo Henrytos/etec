@@ -20,4 +20,4 @@ SELECT * FROM tbAlunos;
 DESCRIBE tbAlunos;
 
 INSERT INTO tbalunos (nome, idade, matricula, curso, senha, foto, serie, nacess, email) 
-VALUES ('Henry ', '23','3213','ds', 'awdwadw','c6542154fff4c25e178f09f455b5327e.png', '3','1', 'franzhenry46@gmail.com')
+VALUES ('Henry ', '23','3213','ds', 'senha_exemplo','c6542154fff4c25e178f09f455b5327e.png', '3','1', 'aluno@example.com')
